@@ -7,7 +7,7 @@ Plans and tickets for this repo live as markdown files in `.scratch/`, which is 
 - One feature per directory: `.scratch/<feature>/`
 - `/ship` writes the spec and its tickets together as `.scratch/<feature>/plan.md`, and its state as `.scratch/<feature>/progress.md`. The plan is the spec that `code-review` reads.
 - Skills that expect Pocock's separate layout use `.scratch/<feature>/spec.md` and `.scratch/<feature>/issues/<NN>-<slug>.md`.
-- Because `.scratch/` is not in git, worktrees do not contain it. Pass absolute paths into `.scratch/` to sub-agents.
+- Pass absolute paths into `.scratch/` to sub-agents working in the current checkout.
 
 ## When a skill says "publish to the issue tracker"
 
