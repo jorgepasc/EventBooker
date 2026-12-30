@@ -38,12 +38,9 @@ Path: `.scratch/<feature>/progress.md`. The orchestrator's recovery map: rewrite
 ```markdown
 # <feature> progress
 Status: planning | planned | building | reviewing | landing | done
-Checkout: <absolute path>   Branch: <current branch>   Starting commit: <sha>   Base: <ref>
+Branch: feat/<feature>   Worktree: .worktrees/<feature>   Base: <ref>
 Models: builder=<...> escalation=<...> reviewer=<...>
 Next: <the single next action>
-
-## Pre-existing changes
-- <staged, unstaged and untracked paths, status and separate index/working-tree content fingerprints; preserve throughout>
 
 ## Tasks
 - [ ] 01 <title> (not started | in-progress | done <sha> | parked: <why>)
@@ -63,11 +60,10 @@ Next: <the single next action>
 Pass pointers, not content. Use the model you chose for the builder role.
 
 ```text
-You are building one task in the current shared checkout. No other agent may edit or commit there at the same time.
+You are building one task in an isolated worktree.
 
-Checkout: <absolute path>      Branch: <current branch>
+Worktree: <absolute path>      Branch: feat/<feature>
 Plan:     <absolute path to plan.md>   Your task: <NN>
-Pre-existing changes: <recorded baseline from progress.md>
 Read first: the plan, GLOSSARY.md, docs/adr/ entries touching your area, AGENTS.md.
 
 Test mode: <tdd | after | none>
@@ -76,16 +72,16 @@ Test mode: <tdd | after | none>
 - none: implement; add no new tests.
 The seams are already agreed. Do not ask the user about them.
 
-Do only this task. Do not touch other tasks, and do not fix unrelated failures. Preserve all pre-existing staged, unstaged, and untracked changes; do not stash, reset, clean, overwrite, stage, or commit them. If a task needs a pre-existing changed file, stop and report the conflict.
+Do only this task. Do not touch other tasks, and do not fix unrelated failures.
 Run these until all pass: <sensors.fast commands>
-Then commit only task files explicitly by path, without disturbing unrelated staged changes, with a short imperative message that says why. Verify the commit and pre-existing changes. No co-author trailer, no "Generated with" line. Use the repo's git identity as configured.
+Then commit in the worktree with a short imperative message that says why. No co-author trailer, no "Generated with" line. Use the repo's git identity as configured.
 Report in at most five lines: what you did, the commit SHA, and anything the plan did not cover.
 ```
 
 ## Fix-round brief
 
 ```text
-The task <NN> sensors are red. Same checkout, branch, pre-existing changes, and plan as before. Preserve those changes and do not edit or commit concurrently with anyone else.
+The task <NN> sensors are red. Same worktree and plan as before.
 Failing output (last 40 lines):
 <output>
 Fix the cause, not the symptom. Re-run the sensors, commit when green, report in three lines.
@@ -94,8 +90,8 @@ Fix the cause, not the symptom. Re-run the sensors, commit when green, report in
 ## Fixer brief (review findings)
 
 ```text
-Fix these review findings in the checkout, then re-run <sensors.full commands> and commit only the fix files. Preserve the recorded pre-existing changes; do not edit or commit concurrently with anyone else.
-Checkout: <path>   Branch: <current branch>   Plan: <path>
+Fix these review findings in the worktree, then re-run <sensors.full commands> and commit.
+Worktree: <path>   Plan: <path>
 Spec findings (must fix):
 <list>
 Standards findings (must fix):
