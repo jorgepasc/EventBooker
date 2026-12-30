@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Modules\Events\Events.csproj" />
+    <ProjectReference Include="..\Modules\Reservations\Reservations.csproj" />
+    <ProjectReference Include="..\ReservaPlazas.ServiceDefaults\ReservaPlazas.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+</Project>

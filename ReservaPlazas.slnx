@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ReservaPlazas.Api/ReservaPlazas.Api.csproj" />
+    <Project Path="src/ReservaPlazas.AppHost/ReservaPlazas.AppHost.csproj" />
+    <Project Path="src/ReservaPlazas.ServiceDefaults/ReservaPlazas.ServiceDefaults.csproj" />
+    <Project Path="src/ReservaPlazas.SharedKernel/ReservaPlazas.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/">
+    <Project Path="src/Modules/Events/Events.csproj" />
+    <Project Path="src/Modules/Reservations/Reservations.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Events.UnitTests/Events.UnitTests.csproj" />
+    <Project Path="tests/ReservaPlazas.ArchitectureTests/ReservaPlazas.ArchitectureTests.csproj" />
+    <Project Path="tests/ReservaPlazas.IntegrationTests/ReservaPlazas.IntegrationTests.csproj" />
+    <Project Path="tests/Reservations.UnitTests/Reservations.UnitTests.csproj" />
+  </Folder>
+</Solution>

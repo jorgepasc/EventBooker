@@ -1,0 +1,5 @@
+@ReservaPlazas.Api_HostAddress = http://localhost:5063
+
+### Estado de la API y de PostgreSQL: 200 "Healthy" o 503 "Unhealthy"
+GET {{ReservaPlazas.Api_HostAddress}}/health
+Accept: text/plain
