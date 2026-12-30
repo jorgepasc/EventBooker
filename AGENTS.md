@@ -1,10 +1,14 @@
 # ReservaPlazas
 
-Modular monolith on .NET 10 with Aspire: `src/Modules/Events`, `src/Modules/Reservations`, shared kernel, API and AppHost. Architecture rules are enforced by `tests/ReservaPlazas.ArchitectureTests`.
+Modular monolith on .NET 10 with Aspire: `src/Modules/Events`, `src/Modules/Reservations`, shared kernel, API and AppHost. Architecture rules belong in `tests/ReservaPlazas.ArchitectureTests`, which has no tests yet: until it does, nothing enforces them.
+
+## Verify
+
+A change to code or build files is done when `pwsh ./verify.ps1` exits 0. Use `pwsh ./verify.ps1 -Fast` while working; the full run adds the integration tests and needs Docker. If it fails, fix the cause: don't skip or weaken a test, or edit `verify.ps1`, to make it pass.
 
 ## Workflow
 
-Make small changes directly, without `/ship`: small fixes and technical chores (packages, config, tooling, docs, local refactors) that don't change a contract, business rule, state transition, schema or module boundary. Several files is fine. Run the relevant `sensors.fast` commands from `.ship.md` when code or build files change, and leave the result uncommitted unless the user asks for a commit or PR.
+Make small changes directly, without `/ship`: small fixes and technical chores (packages, config, tooling, docs, local refactors) that don't change a contract, business rule, state transition, schema or module boundary. Several files is fine. Verify as above, and leave the result uncommitted unless the user asks for a commit or PR.
 
 Use `/ship` for everything else: features, and anything that touches that list. Only the user can start it, so if a change needs it, say why and ask them to run it. If you can't tell, ask one question. It sizes the change, grills, plans, builds task by task in sub-agents, verifies, reviews and opens the PR. Run it with no argument to resume. Its configuration (sensors, limits) is in `.ship.md`; models are chosen per run, not stored.
 
