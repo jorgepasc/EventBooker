@@ -1,6 +1,6 @@
 ---
 name: ship
-description: "Run a change end to end: size it, grill, write a plan, build it task by task in fresh sub-agents, verify with deterministic sensors, two-axis review, fix loop, commit, PR. The single entry point: use it for any change beyond a one-line fix. With no argument it resumes the unfinished feature recorded in .scratch/<feature>/progress.md."
+description: "Run a change end to end: size it, grill, write a plan, build it task by task in fresh sub-agents, verify with deterministic sensors, two-axis review, fix loop, commit, PR. Use it for features and any change to a contract, business rule, state transition, schema or module boundary; small fixes and technical chores are made directly, without it. With no argument it resumes the unfinished feature recorded in .scratch/<feature>/progress.md."
 disable-model-invocation: true
 ---
 
