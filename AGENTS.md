@@ -1,8 +1,8 @@
 # ReservaPlazas
 
-Modular monolith on .NET 10 with Aspire: `src/Modules/Events`, `src/Modules/Reservations`, shared kernel, API and AppHost. Architecture rules belong in `tests/ReservaPlazas.ArchitectureTests`, which has no tests yet: until it does, nothing enforces them.
+Modular monolith on .NET 10 with Aspire: `src/Modules/Shows`, `src/Modules/Reservations`, shared kernel, API and AppHost. Architecture rules belong in `tests/ReservaPlazas.ArchitectureTests`, which has no tests yet: until it does, nothing enforces them.
 
-Before touching domain code, read `GLOSSARY.md` (the words), `docs/domain.md` (modules, rules, concurrency) and `docs/adr/` (why). They describe the agreed design, which is not built yet: `Events` is to be renamed `Shows`.
+Before touching domain code, read `GLOSSARY.md` (the words), `docs/domain.md` (modules, rules, concurrency) and `docs/adr/` (why). They describe the agreed design, which is not built yet.
 
 ## Verify
 

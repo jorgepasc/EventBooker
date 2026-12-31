@@ -26,7 +26,7 @@ try {
     Step 'Build' { dotnet build ReservaPlazas.slnx --nologo }
     Step 'Format' { dotnet format ReservaPlazas.slnx --verify-no-changes --no-restore }
 
-    Test-Project 'Events.UnitTests'
+    Test-Project 'Shows.UnitTests'
     Test-Project 'Reservations.UnitTests'
     Test-Project 'ReservaPlazas.ArchitectureTests'
 

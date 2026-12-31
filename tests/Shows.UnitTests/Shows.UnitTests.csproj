@@ -10,7 +10,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\Modules\Events\Events.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Shows\Shows.csproj" />
   </ItemGroup>
 
   <ItemGroup>

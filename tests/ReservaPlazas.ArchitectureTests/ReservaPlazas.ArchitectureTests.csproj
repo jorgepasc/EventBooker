@@ -11,7 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\Modules\Events\Events.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Shows\Shows.csproj" />
     <ProjectReference Include="..\..\src\Modules\Reservations\Reservations.csproj" />
     <ProjectReference Include="..\..\src\ReservaPlazas.SharedKernel\ReservaPlazas.SharedKernel.csproj" />
   </ItemGroup>

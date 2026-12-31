@@ -14,7 +14,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <InternalsVisibleTo Include="Events.UnitTests" />
+    <InternalsVisibleTo Include="Shows.UnitTests" />
   </ItemGroup>
 
 </Project>
