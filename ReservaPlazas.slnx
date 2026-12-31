@@ -7,6 +7,7 @@
   </Folder>
   <Folder Name="/src/Modules/">
     <Project Path="src/Modules/Shows/Shows.csproj" />
+    <Project Path="src/Modules/Shows.Contracts/Shows.Contracts.csproj" />
     <Project Path="src/Modules/Reservations/Reservations.csproj" />
   </Folder>
   <Folder Name="/tests/">
