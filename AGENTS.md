@@ -12,10 +12,10 @@ A change to code or build files is done when `pwsh ./verify.ps1` exits 0. Use `p
 
 Make small changes directly, without `/ship`: small fixes and technical chores (packages, config, tooling, docs, local refactors) that don't change a contract, business rule, state transition, schema or module boundary. Several files is fine. Verify as above, and leave the result uncommitted unless the user asks for a commit or PR.
 
-Use `/ship` for everything else: features, and anything that touches that list. Only the user can start it, so if a change needs it, say why and ask them to run it. If you can't tell, ask one question. It sizes the change, grills, plans, builds task by task in sub-agents, verifies, reviews and opens the PR. Run it with no argument to resume. Its configuration (sensors, limits) is in `.ship.md`; models are chosen per run, not stored.
+Use `/ship` for everything else: features, and anything that touches that list. Only the user can start it, so if a change needs it, say why and ask them to run it. If you can't tell, ask one question. It sizes the change, grills, plans, builds task by task in sub-agents, verifies, reviews and opens small PRs of one or a few related tasks, each merged into `develop` before the next starts. Run it with no argument to resume. Its configuration (sensors, limits) is in `.ship.md`; models are chosen per run, not stored.
 
 - Commit with the repo's own git identity. No AI attribution anywhere: no co-author trailer, no "Generated with" line, no session link in commits or PRs.
-- When work goes through `/ship` or the user asks for a PR, open it to the base branch and fix its checks until they pass. Never merge it yourself.
+- When work goes through `/ship` or the user asks for a PR, open it to the base branch and fix its checks until they pass. Merge only a `/ship` PR the user approved as `merge: auto`, under the conditions in the skill, or one the user tells you to merge.
 
 ## Agent skills
 
