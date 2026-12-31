@@ -20,13 +20,19 @@ The public boundaries tests go through. Fewest possible, ideally one.
 ## Out of scope
 What this does not do.
 
+## Pull requests
+In order. Each is merged before the next one starts.
+
+| PR | Tasks | Merge | Why grouped, and why this merge mode |
+|---|---|---|---|
+| 1 <title> | 01, 02 | auto or human | <one line> |
+
 ## Tasks
 
 ### 01 <title>
 - test: tdd | after | none
 - risk: normal | high
 - blocked by: -
-- parallel-ok: no
 - acceptance:
   - <observable behaviour, checkable by a command or a test>
 ```
@@ -37,13 +43,16 @@ Path: `.scratch/<feature>/progress.md`. The orchestrator's recovery map: rewrite
 
 ```markdown
 # <feature> progress
-Status: planning | planned | building | reviewing | landing | done
-Branch: feat/<feature>   Worktree: .worktrees/<feature>   Base: <ref>
+Status: planning | planned | building | reviewing | landing | waiting | done
+Worktree: .worktrees/<feature>   Base: <ref>
 Models: builder=<...> escalation=<...> reviewer=<...>
 Next: <the single next action>
 
+## Pull requests
+- [ ] 1 <title>, tasks 01-02, merge <auto|human> (not started | building <branch> | waiting #<n> | merged #<n>)
+
 ## Tasks
-- [ ] 01 <title> (not started | in-progress | done <sha> | parked: <why>)
+- [ ] 01 <title> (not started | in-progress | built <sha> | done #<n> | parked: <why>)
 
 ## Rulings
 - <decision> / <why> / <cost if wrong>
@@ -62,7 +71,7 @@ Pass pointers, not content. Use the model you chose for the builder role.
 ```text
 You are building one task in an isolated worktree.
 
-Worktree: <absolute path>      Branch: feat/<feature>
+Worktree: <absolute path>      Branch: <branch>
 Plan:     <absolute path to plan.md>   Your task: <NN>
 Read first: the plan, GLOSSARY.md, docs/adr/ entries touching your area, AGENTS.md.
 
@@ -76,6 +85,27 @@ Do only this task. Do not touch other tasks, and do not fix unrelated failures.
 Run these until all pass: <sensors.fast commands>
 Then commit in the worktree with a short imperative message that says why. No co-author trailer, no "Generated with" line. Use the repo's git identity as configured.
 Report in at most five lines: what you did, the commit SHA, and anything the plan did not cover.
+```
+
+## Pull request
+
+Title: what it achieves, in the imperative.
+
+```markdown
+## What it does
+Two or three sentences, in the terms of `GLOSSARY.md`. With several tasks, one line on each, with its commit.
+
+## How to read it
+The files in the order that makes sense, with one line on each.
+
+## Verified
+Sensor results, review result, and whether GitHub ran any check.
+
+## Deferred
+What was left out and why, or "Nothing".
+
+## Reverting
+One line on how reversible it is.
 ```
 
 ## Fix-round brief
