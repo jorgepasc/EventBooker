@@ -11,8 +11,6 @@ ReservaPlazas exists to practise concurrency: many attendees compete for the sam
 | Changes when | The organiser edits | Attendees reserve |
 | Contention | Low | High |
 
-`Shows` is still called `Events` in the code.
-
 ```mermaid
 flowchart LR
     Reservations --> Contracts[Shows.Contracts]

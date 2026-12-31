@@ -7,7 +7,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Modules\Events\Events.csproj" />
+    <ProjectReference Include="..\Modules\Shows\Shows.csproj" />
     <ProjectReference Include="..\Modules\Reservations\Reservations.csproj" />
     <ProjectReference Include="..\ReservaPlazas.ServiceDefaults\ReservaPlazas.ServiceDefaults.csproj" />
   </ItemGroup>

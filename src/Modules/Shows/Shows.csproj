@@ -11,10 +11,11 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\ReservaPlazas.SharedKernel\ReservaPlazas.SharedKernel.csproj" />
+    <ProjectReference Include="..\Shows.Contracts\Shows.Contracts.csproj" />
   </ItemGroup>
 
   <ItemGroup>
-    <InternalsVisibleTo Include="Events.UnitTests" />
+    <InternalsVisibleTo Include="Shows.UnitTests" />
   </ItemGroup>
 
 </Project>

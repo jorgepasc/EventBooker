@@ -6,11 +6,12 @@
     <Project Path="src/ReservaPlazas.SharedKernel/ReservaPlazas.SharedKernel.csproj" />
   </Folder>
   <Folder Name="/src/Modules/">
-    <Project Path="src/Modules/Events/Events.csproj" />
+    <Project Path="src/Modules/Shows/Shows.csproj" />
+    <Project Path="src/Modules/Shows.Contracts/Shows.Contracts.csproj" />
     <Project Path="src/Modules/Reservations/Reservations.csproj" />
   </Folder>
   <Folder Name="/tests/">
-    <Project Path="tests/Events.UnitTests/Events.UnitTests.csproj" />
+    <Project Path="tests/Shows.UnitTests/Shows.UnitTests.csproj" />
     <Project Path="tests/ReservaPlazas.ArchitectureTests/ReservaPlazas.ArchitectureTests.csproj" />
     <Project Path="tests/ReservaPlazas.IntegrationTests/ReservaPlazas.IntegrationTests.csproj" />
     <Project Path="tests/Reservations.UnitTests/Reservations.UnitTests.csproj" />
