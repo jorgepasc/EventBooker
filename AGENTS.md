@@ -2,6 +2,8 @@
 
 Modular monolith on .NET 10 with Aspire: `src/Modules/Events`, `src/Modules/Reservations`, shared kernel, API and AppHost. Architecture rules belong in `tests/ReservaPlazas.ArchitectureTests`, which has no tests yet: until it does, nothing enforces them.
 
+Before touching domain code, read `GLOSSARY.md` (the words), `docs/domain.md` (modules, rules, concurrency) and `docs/adr/` (why). They describe the agreed design, which is not built yet: `Events` is to be renamed `Shows`.
+
 ## Verify
 
 A change to code or build files is done when `pwsh ./verify.ps1` exits 0. Use `pwsh ./verify.ps1 -Fast` while working; the full run adds the integration tests and needs Docker. If it fails, fix the cause: don't skip or weaken a test, or edit `verify.ps1`, to make it pass.
