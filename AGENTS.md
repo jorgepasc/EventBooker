@@ -8,6 +8,8 @@ Before touching domain code, read `GLOSSARY.md` (the words), `docs/domain.md` (m
 
 A change to code or build files is done when `pwsh ./verify.ps1` exits 0. Use `pwsh ./verify.ps1 -Fast` while working; the full run adds the integration tests and needs Docker. If it fails, fix the cause: don't skip or weaken a test, or edit `verify.ps1`, to make it pass.
 
+Run `pwsh ./scripts/install-hooks.ps1` once per clone. The `pre-push` hook then runs `verify.ps1 -Fast` before every push.
+
 ## Workflow
 
 Make small changes directly, without `/ship`: small fixes and technical chores (packages, config, tooling, docs, local refactors) that don't change a contract, business rule, state transition, schema or module boundary. Several files is fine. Verify as above, and leave the result uncommitted unless the user asks for a commit or PR.

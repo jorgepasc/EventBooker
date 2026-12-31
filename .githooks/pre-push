@@ -1,0 +1,4 @@
+#!/bin/sh
+# Runs the fast verification before every push. Skip only with `git push --no-verify`.
+pwsh -NoProfile -File ./verify.ps1 -Fast
+exit $?
